@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://priyanka1113.github.io/AlienFriendsHooks",
+  "homepage": "https://priyanka1113.github.io/AlienFriends-hooks",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
